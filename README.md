@@ -2,11 +2,13 @@
 
 在 Windows 上做大学物理实验、读讲义和试卷、记录测量结果。这里提供桌面版安装包和更新说明。
 
-**[下载 4.7.0 预览版 · Windows x64（221 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/PhysicsLab-4.7.0-win-x64.exe)**　·　[本次更新](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/v4.7.0-preview.1)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/SHA256SUMS.txt)
+**[下载 4.7.0 预览版 · Windows x64（约 219 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/PhysicsLab-4.7.0-win-x64.exe)**　·　[本次更新](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/v4.7.0-preview.1)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/SHA256SUMS.txt)
 
 > 4.7.0 是预览版，需手动安装。安装程序尚未进行 Windows 代码签名，请先核对 SHA-256。
 
 ## 试试这三件事
+
+在启动页点击「开始使用」或按回车进入。
 
 | 从哪里开始 | 可以做什么 |
 | --- | --- |
@@ -30,6 +32,6 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PhysicsLab-4.7.0-win-x64.exe
 
 从这个预览包开始，应用启动时会检查 GitHub 上的正式版，也可在 **设置 → 版本更新** 中手动检查。发现更高版本并验证更新清单后，你可以选择下载。安装前应用会再次核对文件并请求确认。检查更新无需提供模型 API Key。
 
-预览版不会触发正式版更新。在首个正式版发布前，应用会显示暂无正式版更新清单。
+启动检查只推送正式版。在首个正式版发布前，手动检查会显示暂无正式版更新清单。
 
 所有版本均列在 [Releases](https://github.com/jxr54321/PhysicsLab-Releases/releases)。提交[问题反馈](https://github.com/jxr54321/PhysicsLab-Releases/issues/new)时，请提供 Windows 版本、软件版本和复现步骤。请勿在公开反馈或截图中包含 API Key、个人资料和私密对话。
