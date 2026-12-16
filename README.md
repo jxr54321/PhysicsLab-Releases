@@ -2,13 +2,13 @@
 
 在 Windows 上做大学物理实验、读讲义和试卷、记录测量结果。这里提供桌面版安装包和更新说明。
 
-**[下载 4.7.0 预览版 · Windows x64（约 219 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/PhysicsLab-4.7.0-win-x64.exe)**　·　[本次更新](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/v4.7.0-preview.1)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/SHA256SUMS.txt)
+**[下载 4.7.0 预览版 · Windows x64（约 220 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/PhysicsLab-4.7.0-win-x64.exe)**　·　[本次更新](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/v4.7.0-preview.1)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/SHA256SUMS.txt)
 
 > 4.7.0 是预览版，需手动安装。安装程序尚未进行 Windows 代码签名，请先核对 SHA-256。
 
 ## 试试这三件事
 
-在启动页点击「开始使用」或按回车进入。
+看到启动页的波形展开后，点击「开始使用」或按回车进入。开启系统的「减少动态效果」后可直接点击。
 
 | 从哪里开始 | 可以做什么 |
 | --- | --- |
@@ -27,6 +27,8 @@
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\PhysicsLab-4.7.0-win-x64.exe
 ```
+
+本次预览包的 SHA-256 为 `31b469f3ad373e989c961a7a01ed7144bd56fd8295097c0528fd4c2b7d420c05`。
 
 ## 后续版本与反馈
 
