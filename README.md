@@ -4,7 +4,7 @@
 
 **[下载 4.7.0 预览版 · Windows x64（221 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/PhysicsLab-4.7.0-win-x64.exe)**　·　[本次更新](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/v4.7.0-preview.1)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/SHA256SUMS.txt)
 
-> 本次为预发布版本，安装程序尚未进行 Windows 代码签名。此版本需要手动下载和安装，正式自动更新通道尚未启用。
+> 4.7.0 是预览版，需手动安装。安装程序尚未进行 Windows 代码签名，请先核对 SHA-256。
 
 ## 试试这三件事
 
@@ -12,7 +12,7 @@
 | --- | --- |
 | 实验室 | 按大学物理 B 的 12 章探索 38 个交互实验。在重点实验里计时、测量，比较不同参数下的结果。 |
 | 资料 | 打开讲义或试卷，逐页预览、查找和批注，配对查看试题与答案。 |
-| 演武场 | 在选将前预览技能，带新角色进入对局，结束后回看体力和倍率变化。 |
+| 演武场 | 预览角色技能，带新角色进入对局。在战绩中查看胜负、奖励和连胜。 |
 
 课程实验和内置资料可以离线使用。在线智能体需要自行配置模型服务。
 
@@ -27,5 +27,9 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PhysicsLab-4.7.0-win-x64.exe
 ```
 
 ## 后续版本与反馈
+
+从这个预览包开始，应用启动时会检查 GitHub 上的正式版，也可在 **设置 → 版本更新** 中手动检查。发现更高版本并验证更新清单后，你可以选择下载。安装前应用会再次核对文件并请求确认。检查更新无需提供模型 API Key。
+
+预览版不会触发正式版更新。在首个正式版发布前，应用会显示暂无正式版更新清单。
 
 所有版本均列在 [Releases](https://github.com/jxr54321/PhysicsLab-Releases/releases)。提交[问题反馈](https://github.com/jxr54321/PhysicsLab-Releases/issues/new)时，请提供 Windows 版本、软件版本和复现步骤。请勿在公开反馈或截图中包含 API Key、个人资料和私密对话。
