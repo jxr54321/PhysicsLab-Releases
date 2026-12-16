@@ -28,7 +28,7 @@
 Get-FileHash -Algorithm SHA256 -LiteralPath .\PhysicsLab-4.7.0-win-x64.exe
 ```
 
-本次预览包的 SHA-256 为 `31b469f3ad373e989c961a7a01ed7144bd56fd8295097c0528fd4c2b7d420c05`。
+本次预览包的 SHA-256 为 `95a4830aee5b43af919cb90e738c9af372b16ba6c8eeefeeca598f59e260148e`。
 
 ## 后续版本与反馈
 
