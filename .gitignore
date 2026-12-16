@@ -1,0 +1,4 @@
+# The public repository is metadata-only. Upload verified binaries as Release assets.
+/*
+!/.gitignore
+!/README.md

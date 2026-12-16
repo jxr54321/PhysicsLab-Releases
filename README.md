@@ -1,0 +1,31 @@
+# 物理实验室 · Physics Lab
+
+在 Windows 上做大学物理实验、读讲义和试卷、记录测量结果。这里提供桌面版安装包和更新说明。
+
+**[下载 4.7.0 预览版 · Windows x64（221 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/PhysicsLab-4.7.0-win-x64.exe)**　·　[本次更新](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/v4.7.0-preview.1)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.0-preview.1/SHA256SUMS.txt)
+
+> 本次为预发布版本，安装程序尚未进行 Windows 代码签名。此版本需要手动下载和安装，正式自动更新通道尚未启用。
+
+## 试试这三件事
+
+| 从哪里开始 | 可以做什么 |
+| --- | --- |
+| 实验室 | 按大学物理 B 的 12 章探索 38 个交互实验。在重点实验里计时、测量，比较不同参数下的结果。 |
+| 资料 | 打开讲义或试卷，逐页预览、查找和批注，配对查看试题与答案。 |
+| 演武场 | 在选将前预览技能，带新角色进入对局，结束后回看体力和倍率变化。 |
+
+课程实验和内置资料可以离线使用。在线智能体需要自行配置模型服务。
+
+## 安装与校验
+
+1. 下载上方的 EXE 安装包。GitHub 自动生成的 Source code 压缩包仅包含下载说明和仓库配置。
+2. 在下载目录打开 PowerShell，运行下方命令，将结果与校验文件中的 SHA-256 逐位比对。若不一致，请勿运行。
+3. 双击安装包并选择安装位置，可选创建桌面快捷方式。已有安装版请先保存进度、退出应用并选择原安装目录。绿色版用户请另选空目录。
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\PhysicsLab-4.7.0-win-x64.exe
+```
+
+## 后续版本与反馈
+
+所有版本均列在 [Releases](https://github.com/jxr54321/PhysicsLab-Releases/releases)。提交[问题反馈](https://github.com/jxr54321/PhysicsLab-Releases/issues/new)时，请提供 Windows 版本、软件版本和复现步骤。请勿在公开反馈或截图中包含 API Key、个人资料和私密对话。
