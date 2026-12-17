@@ -2,6 +2,8 @@
 
 在手机上读大学物理讲义、拍题提问，在电脑上做实验、记录测量结果。本仓库提供安装包、更新说明和文件校验值。
 
+[Android](#android-410)　·　[Windows](#windows-470-预览版)　·　[厦大资料包](#厦大资料包)
+
 ## Android 4.1.0
 
 **[下载 Android 安装包（约 138 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/android-v4.1.0/PhysicsLab-4.1.0-android.apk)**　·　[本次更新](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/android-v4.1.0)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/android-v4.1.0/SHA256SUMS.txt)
@@ -48,6 +50,19 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PhysicsLab-4.7.0-win-x64.exe
 ```
 
 本次预览包的 SHA-256 为 `95a4830aee5b43af919cb90e738c9af372b16ba6c8eeefeeca598f59e260148e`。
+
+## 厦大资料包
+
+[查看资料包与校验值](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/xmu-data-51438779c107)　·　共 227 份、1,457 页。Windows 和 Android 共用同一套 ZIP。
+
+| 下载 | 主要内容 | 份数 | 大小 |
+| --- | --- | ---: | ---: |
+| [大学物理 B（上）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/xmu-data-51438779c107/PhysicsLab-XMU-b1-a362c7616a7d.zip) | 力学、热学与相对论 | 76 | 31.7 MiB |
+| [大学物理 B（下）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/xmu-data-51438779c107/PhysicsLab-XMU-b2-811b00aa550e.zip) | 电磁学、振动与波动光学 | 76 | 40.8 MiB |
+| [复习资料](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/xmu-data-51438779c107/PhysicsLab-XMU-review-59f0df4560bf.zip) | 期中、期末复习与历年试题 | 22 | 29.9 MiB |
+| [厦大物理专题](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/xmu-data-51438779c107/PhysicsLab-XMU-topics-8e2190db5507.zip) | 专题课件、实验与进阶习题 | 53 | 27.7 MiB |
+
+上方公开的两个安装包已内置资料，无需重复下载。单独使用时，可解压 ZIP 后阅读「原件」和「版式预览」。在带有「厦大资料包」入口的精简版中，进入「资料 → 厦大资料」按需下载，也可以直接导入原始 ZIP，无需解压。移除资料包会保留阅读进度、收藏和笔记。
 
 ## 版本更新与反馈
 
