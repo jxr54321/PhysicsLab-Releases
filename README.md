@@ -2,15 +2,15 @@
 
 手机上读大学物理讲义、拍题提问，电脑上做实验、记录测量结果。本仓库提供 Windows 和 Android 安装包、更新说明与校验值。
 
-[安卓](#android-412)　·　[Windows](#windows-472-预览版)　·　[厦大资料包](#厦大资料包)　·　[全部版本](https://github.com/jxr54321/PhysicsLab-Releases/releases)
+[安卓](#android-413)　·　[Windows](#windows-473-预览版)　·　[厦大资料包](#厦大资料包)　·　[全部版本](https://github.com/jxr54321/PhysicsLab-Releases/releases)
 
-> **离线复习前请先下载资料。** 两个平台的新版安装包都只附厦大资料目录。升级后，在「厦大资料」中下载所需课程，或导入下方对应的原始 ZIP。已经下载过独立资料包的用户可继续使用。
+> **离线复习前请先下载资料。** 两个平台的新版安装包都只附厦大资料目录。升级后，在「厦大资料」中下载所需课程，或导入下方对应的原始 ZIP。下方四个基础包可继续使用。若应用内显示其他资料有新版本，只需下载该包。
 
-## Android 4.1.2
+## Android 4.1.3
 
-**[下载 Android 安装包（4.6 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/android-v4.1.2/PhysicsLab-4.1.2-android.apk)**　·　[更新说明](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/android-v4.1.2)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/android-v4.1.2/SHA256SUMS.txt)
+**[下载 Android 安装包（4.6 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/android-v4.1.3/PhysicsLab-4.1.3-android.apk)**　·　[更新说明](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/android-v4.1.3)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/android-v4.1.3/SHA256SUMS.txt)
 
-适用于 Android 8.0 及以上，建议使用新版 Android System WebView。已安装同签名的 4.0.0、4.1.0 或 4.1.1，可从「设置 → 版本更新」检查，或直接打开 APK 覆盖安装。请勿先卸载。
+适用于 Android 8.0 及以上，建议使用新版 Android System WebView。已安装同签名的 4.0.0、4.1.0、4.1.1 或 4.1.2，可从「设置 → 版本更新」检查，或直接打开 APK 覆盖安装。请勿先卸载。
 
 | 在手机上 | 可以试试 |
 | --- | --- |
@@ -19,11 +19,11 @@
 | 带着资料提问 | 点「引用此页问 AI」或「附整份」，检查附件后再发送。复杂公式和扫描题可另附本页图片。 |
 | 历史与设置 | 从主界面向右滑，搜索、置顶或切换对话，在侧栏的「设置」中预览主题、字号和动效。 |
 
-APK 的 SHA-256 为 `450e28cd1d08cbe652cf641e7c3e6e64ed8ed36e0ee1a1dc21d1d97c0c2c8e9b`。
+APK 的 SHA-256 为 `3ee6fcbf3dba90715af3c8167e0310231e3dc57cad0a409d0eb2aff36cae28fc`。
 
-## Windows 4.7.2 预览版
+## Windows 4.7.3 预览版
 
-**[下载 Windows x64 安装包 · 预览版（114.8 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.2-preview.1/PhysicsLab-4.7.2-win-x64.exe)**　·　[更新说明](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/v4.7.2-preview.1)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.2-preview.1/SHA256SUMS.txt)
+**[下载 Windows x64 安装包 · 预览版（114.8 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.3-preview.1/PhysicsLab-4.7.3-win-x64.exe)**　·　[更新说明](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/v4.7.3-preview.1)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/v4.7.3-preview.1/SHA256SUMS.txt)
 
 > 此预览版需手动下载安装，尚未进行 Windows 代码签名。请先核对 SHA-256。Windows 自动更新只接收正式版，旧版检查时可能暂时提示无法连接。
 
@@ -36,10 +36,10 @@ APK 的 SHA-256 为 `450e28cd1d08cbe652cf641e7c3e6e64ed8ed36e0ee1a1dc21d1d97c0c2
 下载 EXE 安装包。GitHub 自动生成的 Source code 压缩包只含下载说明和仓库配置。在下载目录打开 PowerShell，运行下面的命令。若结果与下方的 SHA-256 不一致，请勿运行安装包。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\PhysicsLab-4.7.2-win-x64.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\PhysicsLab-4.7.3-win-x64.exe
 ```
 
-EXE 的 SHA-256 为 `2a0028f15f7c350b87b7aca3600302ed27971aa1b7991791f3aad737889a759d`。
+EXE 的 SHA-256 为 `29d25a528bb4bcfd6ea5135e663c5c9a54711ca6bd44ae6e71b963d5aa3eb0c2`。
 
 保存进度并退出应用，双击安装包并选择安装位置。已有安装版请选择原安装目录，绿色版用户请另选空目录。看到启动页后，点击「开始使用」或按回车进入。
 
