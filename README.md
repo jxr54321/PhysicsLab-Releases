@@ -2,24 +2,30 @@
 
 手机上读大学物理讲义、拍题提问，电脑上做实验、记录测量结果。本仓库提供 Windows 和 Android 安装包、更新说明与校验值。
 
-[安卓](#android-413)　·　[Windows](#windows-473-预览版)　·　[厦大资料包](#厦大资料包)　·　[全部版本](https://github.com/jxr54321/PhysicsLab-Releases/releases)
+[安卓](#android-420)　·　[Windows](#windows-473-预览版)　·　[厦大资料包](#厦大资料包)　·　[全部版本](https://github.com/jxr54321/PhysicsLab-Releases/releases)
 
 > **离线复习前请先下载资料。** 两个平台的新版安装包都只附厦大资料目录。升级后，在「厦大资料」中下载所需课程，或导入下方对应的原始 ZIP。下方四个基础包可继续使用。若应用内显示其他资料有新版本，只需下载该包。
 
-## Android 4.1.3
+## Android 4.2.0
 
-**[下载 Android 安装包（4.6 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/android-v4.1.3/PhysicsLab-4.1.3-android.apk)**　·　[更新说明](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/android-v4.1.3)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/android-v4.1.3/SHA256SUMS.txt)
+**[下载安卓安装包（4.8 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/android-v4.2.0/PhysicsLab-4.2.0-android.apk)**　·　[本次更新](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/android-v4.2.0)　·　[SHA-256 校验文件](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/android-v4.2.0/SHA256SUMS.txt)
 
-适用于 Android 8.0 及以上，建议使用新版 Android System WebView。已安装同签名的 4.0.0、4.1.0、4.1.1 或 4.1.2，可从「设置 → 版本更新」检查，或直接打开 APK 覆盖安装。请勿先卸载。
+适用于 Android 8.0 及以上，建议使用新版 Android System WebView。已安装同签名的 4.0.0 或 4.1.0 至 4.1.3，可从「设置 → 版本更新」检查，也可打开 APK 直接覆盖安装。请勿先卸载。升级后首次启动会显示一次更新说明，之后可在版本更新页重新查看。
 
 | 在手机上 | 可以试试 |
 | --- | --- |
-| 对话 | 拍题、插入公式。拨动首页卫星，轻点查看圆轨道。单摆、折射和圆轨道均可离线调节，连接模型后也可按问题生成演示。 |
-| 资料 | 横滑书架选分册，点开资料后按需下载，离线阅读、缩放或记笔记。也可查阅 195 条来源指引。 |
-| 带着资料提问 | 点「引用此页问 AI」或「附整份」，检查附件后再发送。复杂公式和扫描题可另附本页图片。 |
-| 历史与设置 | 从主界面向右滑，搜索、置顶或切换对话，在侧栏的「设置」中预览主题、字号和动效。 |
+| 首页演示 | 点地球查看卫星轨道。调节砝码半径，观察角动量守恒。改变温度，对比分子速率分布。三项都可以离线体验。 |
+| 资料 | 在「厦大资料」中按需下载，离线阅读、缩放或记笔记。也可查阅 195 条来源指引。 |
+| 对话 | 拍题、插入公式，或在资料中点「引用此页问 AI」「附整份」。连接模型后可按问题生成交互演示。 |
+| 历史与设置 | 从主界面向右滑，搜索、置顶或切换对话，在「设置」中预览主题、字号和动效。 |
 
-APK 的 SHA-256 为 `3ee6fcbf3dba90715af3c8167e0310231e3dc57cad0a409d0eb2aff36cae28fc`。
+APK 的 SHA-256 为 `52d73037a5367afafb9de9f611ed42e9457e74f007ccec9f879c82db37eb319d`。
+
+### 大学物理 B（上）期末急救手册
+
+[阅读原版 PDF](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/xmu-data-09274764d0d0/PhysicsLab-PhysicsB1-Finals.pdf)　·　[下载安卓资料包（1.8 MiB）](https://github.com/jxr54321/PhysicsLab-Releases/releases/download/xmu-data-09274764d0d0/PhysicsLab-XMU-handbook-09274764d0d0.zip)　·　[资料说明与校验值](https://github.com/jxr54321/PhysicsLab-Releases/releases/tag/xmu-data-09274764d0d0)
+
+共 108 页。打开「资料 → 厦大资料 → 期末急救手册」，在目录中搜索考点或直接跳到自测题、模拟卷和公式速查。安卓 4.2.0 可在应用内下载，也可以导入上方未解压的 ZIP。电脑上请直接阅读 PDF。
 
 ## Windows 4.7.3 预览版
 
